@@ -11,3 +11,6 @@
 15:20-16:10| | OOP244D| | | |
 16:15-17:05| | OOP244D| | | |
 17:10-18:00| | | | ||
+
+
+**If you would like to meet at another time(ie before or after classes on other days) I am open to that, just ask me ahead of time.
