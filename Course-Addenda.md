@@ -3,14 +3,15 @@
 * Office: Rm 2101T 
 * email: elnaz.delpisheh@senecacollege.ca
 * webpage: https://scs.senecac.on.ca/~oop244
+* class content: https://github.com/Seneca-OOP244/OOP244CD
 
 **Evaluation**
 
-* Assignment: 25%
-* Labs: 20%
-* Quizzes: 5%
-* Tests: 20%
-* Final: 30%
+* Final Project: 20%
+* Workshops: 30%
+* Quizzes: 15%
+* Tests: 25%
+* Final: 10%
 
 **Assignment Completion**
 
@@ -21,18 +22,3 @@ Regardless of how long it takes you to complete this assignment, you will need t
 **Missed Test Policy**
 
 If you miss a test, the next test or exam mark will be used as the mark for your missed test.
-
-
-**In class code examples**
-
-To access the code from class, you can either:
-* clone and pull this repository
-* To clone (done only once, the first time to set up)
-* log onto matrix
-* clone and create the repo:
-*git clone git@github.com:elnazd/OOP244D.git
-* To pull (used to update files after each class)  
-* log onto matrix
-* change into the folder for this class: cd OOP244D
-* pull the repo: git pull origin
-* view and/or download them from github: https://github.com/elnaz/oop244D
